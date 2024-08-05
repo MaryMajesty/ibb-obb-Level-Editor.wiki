@@ -7,10 +7,10 @@ One of those little fin fuckers that keep messing up my runs
 ## Properties
 *attractionRange*: "60"  
 *chaseSpeed*: "20"  
-*hate*: `fin, ibb, obb`, `fins, ibb, obb`, "ibb, obb", "ibb,obb", "levelmen"  
-*love*: "fins", "ibb", "ibb, obb", "ibb,obb", "levelman", "levelmen", "obb"  
-*seeThroughSplit*: "true"  
-*unnumbable*: "false", "true"
+*hate*: `fin, ibb, obb`, `fins, ibb, obb`, `ibb, obb`, `ibb,obb`, `levelmen`  
+*love*: `fins`, `ibb`, `ibb, obb`, `ibb,obb`, `levelman`, `levelmen`, `obb`  
+*seeThroughSplit*: `true`  
+*unnumbable*: `false`, `true`
 
 ## Additional Notes
 
