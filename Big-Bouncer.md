@@ -11,4 +11,4 @@ Big Bouncer
 <ins>jumpHeight</ins>: `10`, `12`, `16`, `20`, `22`, `28`, `48`, `50`, `8`  
 *maxSpeed*: `13`, `14`, `15`, `16`, `18`, `28`, `33`, `40`, `5`, `50`, `60`, `7`  
 <ins>script</ins>: `bounce_basic`, `endboss2`  
-*size*: `2`  
+*size*: `2`
