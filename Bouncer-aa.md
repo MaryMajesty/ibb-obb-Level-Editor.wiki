@@ -1,1 +1,2 @@
-![Icon](https://raw.githubusercontent.com/MaryMajesty/ibb-obb-Level-Editor/main/Icons/Bouncer.png)
+![Icon](https://raw.githubusercontent.com/MaryMajesty/ibb-obb-Level-Editor/main/Icons/Bouncer.png)  
+![Image](https://raw.githubusercontent.com/MaryMajesty/ibb-obb-Level-Editor/main/Images/Bouncer.png)
