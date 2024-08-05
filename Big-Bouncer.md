@@ -1,4 +1,3 @@
-Big Bouncer
 *Tileset: cast, ID: 10*  
 ![Icon](https://raw.githubusercontent.com/MaryMajesty/ibb-obb-Level-Editor/main/Icons/cast/10.png)
 
